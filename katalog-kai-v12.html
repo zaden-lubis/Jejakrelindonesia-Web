@@ -1,0 +1,1928 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jejak Rel Indonesia – Katalog Kereta Api</title>
+<meta name="author" content="WebKita">
+<meta name="description" content="Jejak Rel Indonesia: sejarah, jenis kereta, dan daftar stasiun kereta api di Indonesia. Dibuat oleh WebKita.">
+<!-- Dibuat oleh WebKita -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f6; --card:#fff; --ink:#101828; --mute:#55637a; --line:#d3dae6;
+  --navy:#14213d; --orange:#e8680f; --orange-soft:#fde9d9;
+  --head:'Barlow Condensed','Arial Narrow',sans-serif;
+  --body:'Barlow',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e1626;--card:#16223a;--ink:#eef2f9;--mute:#9db0cc;--line:#2a3a58;--navy:#0a1220;--orange:#ff8a3d;--orange-soft:#3a2415}
+}
+:root[data-theme="dark"]{--bg:#0e1626;--card:#16223a;--ink:#eef2f9;--mute:#9db0cc;--line:#2a3a58;--navy:#0a1220;--orange:#ff8a3d;--orange-soft:#3a2415}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* nav */
+header.nav{
+  background:rgba(255,255,255,0.88);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  color:var(--ink);
+  border-bottom:1px solid var(--line);
+  border-top:3px solid var(--orange);
+  position:sticky;
+  top:0;
+  z-index:20;
+  box-shadow:0 4px 20px rgba(16,24,40,0.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) header.nav{background:rgba(22,34,58,0.88);box-shadow:0 4px 24px rgba(0,0,0,0.28)}
+}
+:root[data-theme="dark"] header.nav{background:rgba(22,34,58,0.88);box-shadow:0 4px 24px rgba(0,0,0,0.28)}
+.nav .wrap{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:68px;
+  gap:20px;
+  max-width:1160px;
+}
+.brand{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  flex-shrink:0;
+}
+.brand-logo{
+  background:#ffffff;
+  padding:5px 10px;
+  border-radius:8px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid rgba(20,33,61,0.12);
+  box-shadow:0 2px 6px rgba(0,0,0,0.06);
+}
+.brand-logo img{
+  height:26px;
+  width:auto;
+  display:block;
+}
+.brand-sub{
+  font:700 1.15rem/1.1 var(--head);
+  letter-spacing:0.03em;
+  text-transform:uppercase;
+  color:var(--ink);
+  border-left:2px solid var(--line);
+  padding-left:12px;
+}
+.nav nav.menu{
+  display:flex;
+  gap:6px;
+  align-items:center;
+  background:var(--bg);
+  padding:5px;
+  border-radius:99px;
+  border:1px solid var(--line);
+}
+.nav nav.menu a{
+  text-decoration:none;
+  font-weight:600;
+  font-size:0.9rem;
+  padding:6px 16px;
+  border-radius:99px;
+  color:var(--mute);
+  transition:all 0.18s ease;
+}
+.nav nav.menu a:hover{
+  color:var(--ink);
+  background:var(--card);
+  box-shadow:0 2px 6px rgba(16,24,40,0.06);
+}
+.kanan{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+#theme{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  background:var(--bg);
+  border:1px solid var(--line);
+  color:var(--ink);
+  border-radius:99px;
+  padding:7px 14px;
+  cursor:pointer;
+  font:600 0.85rem var(--body);
+  transition:all 0.18s ease;
+}
+#theme:hover{
+  border-color:var(--orange);
+  color:var(--orange);
+}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 71px);display:flex;align-items:center;background:var(--navy);color:#fff;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scrim{position:absolute;inset:0;background:linear-gradient(180deg,#0a122099 0%,#0a122055 45%,#0a1220cc 100%)}
+.hero-in{position:relative;z-index:1;text-align:center;display:flex;flex-direction:column;align-items:center}
+.eyebrow{font:600 .9rem var(--body);letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.hero .btn{border-radius:99px;background:#ffffff30;backdrop-filter:blur(8px);border:1px solid #ffffff66;padding:13px 30px}
+.down{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:1;color:#fff;line-height:0;padding:8px}
+@media(max-width:760px){
+  .nav .wrap{height:60px;gap:10px}
+  .brand-sub{display:none}
+  .brand-logo img{height:22px}
+  .nav nav.menu{gap:2px;padding:3px}
+  .nav nav.menu a{padding:5px 10px;font-size:0.82rem}
+  #theme span{display:none}
+  #theme{padding:7px 10px}
+}
+.scene{position:absolute;left:0;right:0;bottom:0;display:none}
+.no-video{background:radial-gradient(120% 90% at 70% 10%,#24396b,var(--navy))}
+.no-video .scene{display:block}
+.scene .track{margin:0}
+.run{position:absolute;bottom:20px;left:0;width:min(420px,70vw);animation:jalan 14s linear infinite}
+@keyframes jalan{from{transform:translateX(-100%)}to{transform:translateX(100vw)}}
+.hero h1{font:700 clamp(2.6rem,9vw,6rem)/.95 var(--head);margin:0 0 18px;max-width:14ch;letter-spacing:.005em;text-shadow:0 2px 24px #0006}
+.hero p{max-width:52ch;font-size:1.1rem;color:#c9d3e6;margin:0 0 28px}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:600;padding:12px 22px;border-radius:6px;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+/* rel kereta */
+.track{height:34px;margin-top:56px;position:relative;
+  background:
+    repeating-linear-gradient(90deg,#6b4a2b 0 14px,transparent 14px 40px) 0 22px/100% 12px no-repeat,
+    linear-gradient(#aab4c6,#aab4c6) 0 8px/100% 4px no-repeat,
+    linear-gradient(#aab4c6,#aab4c6) 0 20px/100% 4px no-repeat}
+.hero .track::after{content:"";position:absolute;left:0;top:-14px;width:100%;height:1px}
+
+/* sections */
+section{padding:64px 0}
+h2{font:700 clamp(2rem,5vw,3rem)/1 var(--head);margin:0 0 8px}
+.lead{color:var(--mute);max-width:60ch;margin:0 0 40px}
+
+/* timeline: jalur rel zig-zag dengan bantalan kayu/beton & 2 batang rel besi */
+.line {
+  position: relative;
+  margin: 0;
+  padding: 16px 0;
+  list-style: none;
+}
+/* Bantalan rel (sleepers) melintang horizontal di sepanjang jalur tengah */
+.line::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 44px;
+  transform: translateX(-50%);
+  background: repeating-linear-gradient(
+    180deg,
+    #7a5436 0 11px,
+    transparent 11px 28px
+  );
+  border-radius: 3px;
+  opacity: 0.9;
+}
+/* Dua batang rel baja sejajar di atas bantalan */
+.line::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 24px;
+  transform: translateX(-50%);
+  border-left: 4px solid #8c98ad;
+  border-right: 4px solid #8c98ad;
+  box-shadow: inset 1px 0 0 #d5deed, inset -1px 0 0 #d5deed;
+  pointer-events: none;
+}
+.line li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding-bottom: 42px;
+  z-index: 1;
+}
+.line li:last-child {
+  padding-bottom: 0;
+}
+/* Item ganjil: penjelasan di kiri, foto arsip di kanan */
+.line li:nth-child(odd) .tl-card {
+  grid-column: 1;
+  grid-row: 1;
+  margin-right: 54px;
+  text-align: right;
+  border-right: 4px solid var(--orange);
+}
+.line li:nth-child(odd) .tl-media {
+  grid-column: 2;
+  grid-row: 1;
+  margin-left: 54px;
+}
+/* Item genap: foto arsip di kiri, penjelasan di kanan */
+.line li:nth-child(even) .tl-card {
+  grid-column: 2;
+  grid-row: 1;
+  margin-left: 54px;
+  text-align: left;
+  border-left: 4px solid var(--orange);
+}
+.line li:nth-child(even) .tl-media {
+  grid-column: 1;
+  grid-row: 1;
+  margin-right: 54px;
+}
+/* Titik stasiun (wesel/sinyal) tepat di tengah rel */
+.line li::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 5px solid var(--orange);
+  box-shadow: 0 0 0 3px var(--navy);
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.line li:hover::before {
+  transform: translate(-50%, -50%) scale(1.18);
+  background: var(--orange);
+}
+/* Garis cabang penghubung kedua sisi (kiri & kanan) dari tengah rel */
+.line li::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 108px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--line) 0%, var(--orange) 50%, var(--line) 100%);
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+/* Kartu konten setiap babak sejarah */
+.tl-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.05);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.line li:hover .tl-card {
+  transform: translateY(-3px);
+  border-color: var(--orange);
+  box-shadow: 0 10px 24px rgba(16, 24, 40, 0.09);
+}
+/* Kartu foto/footage arsip di sisi berseberangan */
+.tl-media {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.line li:hover .tl-media {
+  transform: translateY(-3px);
+  border-color: var(--orange);
+  box-shadow: 0 12px 26px rgba(16, 24, 40, 0.12);
+}
+.tl-media-img {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--navy);
+  overflow: hidden;
+}
+.tl-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.line li:hover .tl-media img {
+  transform: scale(1.04);
+}
+.tl-media-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(10, 18, 32, 0.78);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  font: 600 0.72rem var(--body);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 6px;
+  border-left: 3px solid var(--orange);
+}
+.tl-media figcaption {
+  padding: 10px 14px;
+  font-size: 0.84rem;
+  color: var(--mute);
+  line-height: 1.4;
+  border-top: 1px solid var(--line);
+}
+.line time {
+  display: inline-block;
+  font: 700 1.35rem/1 var(--head);
+  color: var(--orange);
+  background: var(--orange-soft);
+  padding: 5px 12px;
+  border-radius: 99px;
+  letter-spacing: 0.03em;
+  margin-bottom: 10px;
+}
+.line h3 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+}
+.line p {
+  margin: 0;
+  color: var(--mute);
+  max-width: none;
+  font-size: 0.96rem;
+}
+/* Responsif layar HP: kartu penjelasan & foto tersusun vertikal di kanan rel */
+@media (max-width: 780px) {
+  .line::before {
+    left: 22px;
+    width: 38px;
+  }
+  .line::after {
+    left: 22px;
+    width: 20px;
+  }
+  .line li {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding-left: 62px;
+    padding-right: 0;
+  }
+  .line li:nth-child(odd) .tl-card,
+  .line li:nth-child(even) .tl-card {
+    margin: 0;
+    text-align: left;
+    border-right: 1px solid var(--line);
+    border-left: 4px solid var(--orange);
+  }
+  .line li:nth-child(odd) .tl-media,
+  .line li:nth-child(even) .tl-media {
+    margin: 0;
+  }
+  .line li::before {
+    left: 22px;
+    top: 32px;
+    transform: translate(-50%, -50%);
+  }
+  .line li:hover::before {
+    transform: translate(-50%, -50%) scale(1.18);
+  }
+  .line li::after {
+    left: 34px;
+    top: 32px;
+    width: 28px;
+    transform: translateY(-50%);
+    background: var(--orange);
+  }
+}
+
+/* katalog */
+#katalog{background:var(--card);border-block:1px solid var(--line)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.tools input{flex:1 1 220px;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 14px;border-radius:99px;cursor:pointer;font:inherit;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.tk{text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-left:6px solid var(--orange);border-radius:8px;padding:16px;cursor:pointer;font:inherit}
+.tk:hover{border-color:var(--orange)}
+.tk small{color:var(--mute);font-weight:600}
+.tk h3{font:700 1.5rem/1.1 var(--head);margin:4px 0 8px}
+.tk .rute{font-size:.95rem;color:var(--mute);margin:0;border-top:1px dashed var(--line);padding-top:8px}
+.kosong{color:var(--mute);padding:24px 0}
+
+dialog{border:0;border-radius:10px;padding:0;max-width:480px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#0009}
+.dlg{padding:26px}
+.dlg h3{font:700 2rem/1 var(--head);margin:4px 0 12px}
+.dlg dl{margin:0 0 18px;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+.dlg dt{color:var(--mute)} .dlg dd{margin:0;font-weight:500}
+.dlg button{background:var(--navy);color:#fff;border:0;padding:9px 18px;border-radius:6px;cursor:pointer;font:inherit}
+
+/* footer ala KAI */
+footer {
+  background: var(--navy);
+  color: #c9d3e6;
+  font-size: 0.92rem;
+  border-top: 4px solid var(--orange);
+  position: relative;
+}
+footer::before {
+  content: "";
+  display: block;
+  height: 4px;
+  background: #1f4fa3;
+}
+.ft-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.25fr;
+  gap: 32px;
+  padding: 52px 0 40px;
+}
+@media (max-width: 860px) {
+  .ft-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) {
+  .ft-grid { grid-template-columns: 1fr; }
+}
+.ft-brand {
+  font: 700 1.5rem var(--head);
+  color: #fff;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  text-decoration: none;
+}
+.ft-badge {
+  background: var(--orange);
+  color: #fff;
+  font: 600 0.7rem var(--body);
+  padding: 2px 8px;
+  border-radius: 99px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+footer h4 {
+  font: 700 1.15rem var(--head);
+  color: #fff;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+footer li {
+  margin-bottom: 9px;
+}
+footer ul a {
+  text-decoration: none;
+  color: #b8c4db;
+  transition: color 0.15s ease, padding-left 0.15s ease;
+  display: inline-block;
+}
+footer ul a:hover {
+  color: var(--orange);
+  padding-left: 4px;
+}
+.ft-kontak p {
+  margin: 0 0 10px;
+  line-height: 1.5;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.ft-kontak svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--orange);
+}
+.ft-kontak strong {
+  color: #fff;
+}
+.ft-sosmed {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+.ft-sosmed a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #ffffff12;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.ft-sosmed a:hover {
+  background: var(--orange);
+  transform: translateY(-2px);
+}
+.ft-bottom {
+  border-top: 1px solid #ffffff1a;
+  padding: 20px 0;
+  font-size: 0.85rem;
+  color: #9db0cc;
+}
+.ft-bottom .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.ft-top {
+  text-decoration: none;
+  color: #fff;
+  background: #ffffff14;
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-weight: 500;
+  transition: background 0.15s ease;
+}
+.ft-top:hover {
+  background: var(--orange);
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.run{animation:none;left:20px}}
+#jenis{--ease:cubic-bezier(.22,.75,.2,1);padding:28px 0 8px;scroll-margin-top:72px}
+#jenis>.wrap{max-width:1240px;padding:0 20px}
+.run{bottom:18px}
+#jenis .showcase{display:grid;grid-template-columns:minmax(300px,.9fr) minmax(380px,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding:36px 0 28px}
+#jenis .eyebrow{display:flex;align-items:center;gap:12px;color:var(--orange);font:600 .9rem var(--body);letter-spacing:.2em;text-transform:uppercase}
+#jenis .eyebrow:before{content:"";width:30px;height:2px;background:var(--orange)}
+#jenis .count{color:var(--mute);margin:14px 0 6px;font-weight:600;letter-spacing:.12em}
+#jenis .count b{color:var(--ink);font-size:1.1rem}
+#jenis .jt{font:700 clamp(3rem,7vw,5.6rem)/.92 var(--head);text-transform:uppercase;margin:0;letter-spacing:.005em}
+#jenis .jt .accent{color:var(--orange)}
+#jenis .sub{font-size:1.15rem;margin:14px 0 10px;max-width:34em}
+#jenis .ov{color:var(--mute);max-width:58ch;margin:0 0 18px}
+#jenis .det{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}
+#jenis .dt{border-top:2px solid var(--line);padding-top:10px}
+#jenis .dt h3{margin:0 0 4px;font:700 .78rem var(--body);letter-spacing:.14em;text-transform:uppercase}
+#jenis .dt p{margin:0;color:var(--mute);font-size:.88rem;line-height:1.55}
+#jenis .fact{margin-top:18px;padding:12px 16px;border-left:5px solid var(--orange);background:var(--card);border-radius:0 10px 10px 0;font-size:.9rem;color:var(--mute)}
+#jenis .fact strong{color:var(--ink)}
+#jenis .ctl{display:flex;align-items:center;gap:12px;margin-top:22px}
+#jenis .nb{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+#jenis .nb:hover{border-color:var(--orange)}
+#jenis .nb.next{background:var(--orange);border-color:var(--orange);color:#fff}
+#jenis .nb svg{width:18px}
+#jenis .hint{color:var(--mute);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;margin-left:6px}
+#jenis .stage{position:relative;border-radius:24px;background:radial-gradient(ellipse at 72% 28%,#2f5199 0%,#14213d 58%,#0a1220 100%);min-height:470px;display:grid;place-items:center;overflow:hidden;box-shadow:0 10px 0 -3px var(--line);color:#c9d6ee;touch-action:pan-y}
+#jenis .stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(ellipse,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse,#000 20%,transparent 75%)}
+#jenis .stage:after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,#e8680f55)}
+#jenis .top,#jenis .bot{position:absolute;left:24px;right:24px;display:flex;justify-content:space-between;gap:12px;font:600 .74rem var(--body);letter-spacing:.14em;text-transform:uppercase;z-index:2}
+#jenis .top{top:20px}
+#jenis .top span:first-child{color:#ffb27a}
+#jenis .bot{bottom:18px}
+#jenis .render{position:relative;z-index:1;width:100%;padding:0 12px;filter:drop-shadow(0 18px 20px #0007)}
+#jenis .render svg{width:100%;height:auto;display:block}
+#jenis .bottom{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;border-top:1px solid var(--line);padding:18px 0 30px}
+#jenis .prog{display:flex;align-items:center;gap:12px;color:var(--mute);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+#jenis .ptrack{height:4px;width:min(200px,22vw);background:var(--line);border-radius:4px;overflow:hidden}
+#jenis #bar{height:100%;width:10%;background:var(--orange);transition:width .7s var(--ease)}
+#jenis .dots{display:flex;gap:8px}
+#jenis .dot{width:8px;height:8px;padding:0;border:0;border-radius:9px;background:var(--line);cursor:pointer;transition:all .35s}
+#jenis .dot.on{width:28px;background:var(--orange)}
+#jenis .note{text-align:right;color:var(--mute);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+#jenis .out .copy,#jenis .out .render{opacity:0;transform:translateX(-16px);transition:opacity .3s,transform .3s}
+#jenis .in .copy{animation:ci .6s var(--ease) both}
+#jenis .in .render{animation:vi .8s var(--ease) both}
+@keyframes ci{from{opacity:0;transform:translateX(-22px)}to{opacity:1;transform:none}}
+@keyframes vi{from{opacity:0;transform:translateX(50px) scale(1.04)}to{opacity:1;transform:none}}
+@media (max-width:860px){#jenis .showcase{grid-template-columns:1fr;padding-top:20px}
+#jenis .stage{order:-1;min-height:300px}
+#jenis .bottom{grid-template-columns:1fr auto}
+#jenis .dots{grid-column:1/-1;grid-row:1;justify-content:center}
+#jenis .note{display:none}}
+@media (max-width:480px){#jenis .det{grid-template-columns:1fr}
+#jenis .hint{display:none}}
+@media (prefers-reduced-motion:reduce){#jenis *,#jenis *:before,#jenis *:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+dialog{max-width:560px}
+.dlg small{color:var(--mute);font-weight:600}
+.dlg iframe{display:block;width:100%;height:260px;border:0;border-radius:10px;margin:0 0 16px;background:var(--line)}
+.dlg .aksi{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.dlg a.peta{background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:9px 18px;border-radius:6px}
+
+/* ===== Fullscreen Video Opening Screen ===== */
+body.intro-active {
+  overflow: hidden;
+  height: 100svh;
+}
+
+#intro-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.9s;
+  will-change: opacity, transform;
+}
+
+#intro-screen.hidden {
+  opacity: 0;
+  transform: scale(1.04);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.intro-video-wrap {
+  width: min(760px, 92vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#intro-video {
+  width: 100%;
+  height: auto;
+  max-height: 62svh;
+  object-fit: contain;
+  display: block;
+  background: #ffffff;
+}
+
+#intro-prompt {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(14px) scale(0.96);
+  pointer-events: none;
+  transition: opacity 0.65s cubic-bezier(0.22, 1.32, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1.32, 0.36, 1);
+}
+
+#intro-prompt.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.intro-prompt-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 26px;
+  border-radius: 99px;
+  background: #f4f6fa;
+  border: 1px solid #d3dae6;
+  color: #14213d;
+  font: 600 0.95rem var(--body);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 24px rgba(20, 33, 61, 0.08);
+  animation: promptPulse 2.2s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+  transition: transform 0.3s cubic-bezier(0.22, 1.32, 0.36, 1), background-color 0.25s ease, border-color 0.25s ease;
+}
+
+#intro-prompt.show:hover .intro-prompt-pill {
+  background: #fde9d9;
+  border-color: #e8680f;
+  color: #e8680f;
+  transform: scale(1.04);
+}
+
+#intro-prompt.show:active .intro-prompt-pill {
+  transform: scale(0.95);
+}
+
+.intro-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #e8680f;
+  box-shadow: 0 0 0 4px rgba(232, 104, 15, 0.2);
+}
+
+.intro-sub-hint {
+  font: 500 0.8rem var(--body);
+  color: #6b7a90;
+  letter-spacing: 0.03em;
+}
+
+#intro-skip {
+  position: fixed;
+  top: 20px;
+  right: 22px;
+  background: rgba(20, 33, 61, 0.06);
+  border: 1px solid rgba(20, 33, 61, 0.12);
+  color: #55637a;
+  font: 600 0.78rem var(--body);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+#intro-skip:hover {
+  background: rgba(20, 33, 61, 0.12);
+  color: #14213d;
+}
+
+@keyframes promptPulse {
+  0%, 100% { transform: translateY(0); box-shadow: 0 8px 24px rgba(20, 33, 61, 0.08); }
+  50% { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(232, 104, 15, 0.16); }
+}
+
+/* ===== iOS / iPhone-like Fluid Motion System ===== */
+:root {
+  --spring: cubic-bezier(0.22, 1.32, 0.36, 1);
+  --apple-ease: cubic-bezier(0.25, 1, 0.5, 1);
+  --apple-decel: cubic-bezier(0.16, 1, 0.3, 1);
+  --tactile-press: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+#ios-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, #1f4fa3, var(--orange), #ffb27a);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 999;
+  pointer-events: none;
+  will-change: transform;
+}
+
+header.nav {
+  border-top: none;
+  transition: background 0.45s var(--apple-ease), box-shadow 0.45s var(--apple-ease), border-color 0.45s var(--apple-ease);
+}
+header.nav.scrolled {
+  box-shadow: 0 10px 30px rgba(10, 18, 32, 0.12);
+}
+.nav .wrap {
+  transition: height 0.45s var(--apple-ease);
+}
+header.nav.scrolled .wrap {
+  height: 58px;
+}
+.nav nav.menu {
+  position: relative;
+  isolation: isolate;
+}
+.nav-pill {
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  left: 0;
+  border-radius: 99px;
+  background: var(--card);
+  box-shadow: 0 2px 10px rgba(16, 24, 40, 0.09), 0 0 0 1px rgba(16, 24, 40, 0.04);
+  transition: transform 0.5s var(--spring), width 0.5s var(--spring), opacity 0.25s ease;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+}
+:root[data-theme="dark"] .nav-pill {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .nav-pill {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  }
+}
+.nav nav.menu a {
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s var(--apple-ease), transform 0.25s var(--tactile-press);
+}
+.nav nav.menu a:hover {
+  background: transparent;
+  box-shadow: none;
+}
+.nav nav.menu a.active {
+  color: var(--ink);
+}
+
+.btn, .chip, .tk, #theme, #jenis .nb, .ft-top, .ft-sosmed a {
+  transition: transform 0.38s var(--spring), box-shadow 0.38s var(--apple-ease), background-color 0.28s ease, border-color 0.28s ease, color 0.28s ease, filter 0.28s ease;
+  will-change: transform;
+}
+.btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+.btn:active, .chip:active, .tk:active, #theme:active, #jenis .nb:active {
+  transform: scale(0.95) !important;
+  transition-duration: 0.12s;
+  transition-timing-function: var(--tactile-press);
+}
+
+/* Hero Staggered Entrance (berjalan setelah intro selesai) */
+body.intro-active .hero-in > * {
+  opacity: 0;
+  transform: translateY(24px) scale(0.98);
+}
+body:not(.intro-active) .hero-in > * {
+  opacity: 0;
+  transform: translateY(24px) scale(0.98);
+  animation: iosHeroIn 0.9s var(--apple-decel) forwards;
+}
+body:not(.intro-active) .hero-in .eyebrow { animation-delay: 0.12s; }
+body:not(.intro-active) .hero-in h1 { animation-delay: 0.22s; }
+body:not(.intro-active) .hero-in p { animation-delay: 0.32s; }
+body:not(.intro-active) .hero-in .btn { animation-delay: 0.42s; }
+
+@keyframes iosHeroIn {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.down {
+  animation: iosFloatDown 2.6s var(--apple-ease) infinite;
+}
+@keyframes iosFloatDown {
+  0%, 100% { transform: translate(-50%, 0); opacity: 0.85; }
+  50% { transform: translate(-50%, 7px); opacity: 1; }
+}
+
+#jenis .stage {
+  transition: transform 0.5s var(--apple-decel), box-shadow 0.5s var(--apple-decel);
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+#jenis .stage:hover {
+  box-shadow: 0 22px 46px rgba(10, 18, 32, 0.24);
+}
+#jenis .render {
+  transition: transform 0.55s var(--spring);
+  will-change: transform;
+}
+#jenis .stage:hover .render {
+  transform: translateY(-4px) scale(1.015);
+}
+#jenis .nb:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(232, 104, 15, 0.22);
+}
+#jenis .dot {
+  transition: width 0.45s var(--spring), background-color 0.3s ease, transform 0.3s var(--spring);
+}
+#jenis .dot:hover {
+  transform: scale(1.25);
+}
+
+.rail-progress-beam {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 6px;
+  height: 100%;
+  transform: translateX(-50%) scaleY(0);
+  transform-origin: top center;
+  background: linear-gradient(180deg, var(--orange), #ffb27a);
+  box-shadow: 0 0 14px rgba(232, 104, 15, 0.65);
+  border-radius: 99px;
+  z-index: 1;
+  pointer-events: none;
+  will-change: transform;
+}
+@media (max-width: 780px) {
+  .rail-progress-beam { left: 22px; }
+}
+
+.line li {
+  opacity: 0;
+  transform: translateY(32px) scale(0.97);
+  transition: opacity 0.75s var(--apple-decel), transform 0.8s var(--spring);
+  will-change: opacity, transform;
+}
+.line li.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+.line li::before {
+  transform: translate(-50%, -50%) scale(0.4);
+  transition: transform 0.65s var(--spring) 0.12s, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.line li.is-visible::before {
+  transform: translate(-50%, -50%) scale(1);
+}
+.line li.is-visible:hover::before {
+  transform: translate(-50%, -50%) scale(1.22);
+  box-shadow: 0 0 0 5px rgba(232, 104, 15, 0.25), 0 0 0 3px var(--navy);
+}
+
+.tk {
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(16, 24, 40, 0.04);
+  animation: iosCardPop 0.48s var(--spring) backwards;
+}
+.tk:hover {
+  transform: translateY(-4px) scale(1.012);
+  box-shadow: 0 14px 28px rgba(16, 24, 40, 0.1);
+}
+@keyframes iosCardPop {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.chip:hover {
+  transform: translateY(-1px);
+  border-color: var(--orange);
+}
+.chip[aria-pressed="true"] {
+  box-shadow: 0 6px 16px rgba(232, 104, 15, 0.28);
+}
+
+dialog {
+  border-radius: 22px;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.38);
+  opacity: 0;
+  transform: translateY(28px) scale(0.94);
+  transition: opacity 0.35s var(--apple-decel), transform 0.45s var(--spring), display 0.35s allow-discrete, overlay 0.35s allow-discrete;
+}
+dialog[open] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+@starting-style {
+  dialog[open] { opacity: 0; transform: translateY(28px) scale(0.94); }
+}
+dialog::backdrop {
+  background: rgba(10, 18, 32, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  opacity: 0;
+  transition: opacity 0.35s var(--apple-ease), display 0.35s allow-discrete, overlay 0.35s allow-discrete;
+}
+dialog[open]::backdrop { opacity: 1; }
+@starting-style {
+  dialog[open]::backdrop { opacity: 0; }
+}
+
+#theme svg { transition: transform 0.55s var(--spring); }
+#theme.spin svg { transform: rotate(180deg) scale(1.15); }
+
+.reveal-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s var(--apple-decel), transform 0.75s var(--spring);
+}
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.dlg-media-box {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--navy);
+  border: 1px solid var(--line);
+  margin: 0 0 14px;
+}
+.dlg-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+.dlg-tab {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--mute);
+  font: 600 0.84rem var(--body);
+  cursor: pointer;
+  transition: all 0.25s var(--apple-ease);
+}
+.dlg-tab[aria-selected="true"] {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+}
+.dlg-photo-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--navy);
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  margin: 0 0 14px;
+}
+.dlg-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.35s ease, transform 0.5s var(--apple-decel);
+}
+.dlg-photo-wrap:hover img {
+  transform: scale(1.03);
+}
+.dlg-photo-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(10, 18, 32, 0.8);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  font: 600 0.72rem var(--body);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border-left: 3px solid var(--orange);
+}
+.dlg-photo-caption {
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  color: var(--mute);
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+
+</style>
+</head>
+<body class="intro-active">
+<!-- Opening Video Screen (video_1.mp4 harus berada satu folder dengan file HTML ini) -->
+<div id="intro-screen" role="dialog" aria-modal="true" aria-label="Pembukaan Jejak Rel Indonesia">
+  <button id="intro-skip" type="button" aria-label="Lewati pembukaan">Lewati ✕</button>
+  <div class="intro-video-wrap">
+    <video id="intro-video" autoplay muted playsinline preload="auto">
+      <source src="video_1.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div id="intro-prompt" role="button" tabindex="0" aria-label="Tekan apa saja untuk masuk ke web">
+    <div class="intro-prompt-pill">
+      <span class="intro-dot"></span>
+      <span>Tekan apa saja</span>
+    </div>
+    <span class="intro-sub-hint">Klik layar atau tekan tombol keyboard untuk masuk</span>
+  </div>
+</div>
+<div id="ios-scroll-progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#beranda" aria-label="Beranda PT Kereta Api Indonesia - Jejak Rel Indonesia">
+      <span class="brand-logo">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20PT%20Kereta%20Api%20Indonesia%20(Persero)%202020.svg" alt="Logo PT Kereta Api Indonesia (Persero)">
+      </span>
+      <span class="brand-sub">Jejak Rel Indonesia</span>
+    </a>
+    <nav class="menu" aria-label="Navigasi utama">
+      <span class="nav-pill" aria-hidden="true"></span>
+      <a href="#jenis">Jenis Kereta</a>
+      <a href="#sejarah">Sejarah</a>
+      <a href="#katalog">Stasiun</a>
+    </nav>
+    <div class="kanan">
+      <button id="theme" aria-label="Ganti mode terang atau gelap">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <span>Tema</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="hero no-video" id="beranda">
+  <!-- Video hero: kereta.mp4 harus satu folder dengan file ini -->
+  <video id="vid" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+    <source src="kereta.mp4" type="video/mp4">
+  </video>
+  <div class="scrim"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">Perjalanan rel Indonesia</span>
+    <h1>Lebih dari 150 tahun di atas rel.</h1>
+    <p>Dari jalur Semarang–Tanggung sampai kereta cepat Whoosh. Telusuri sejarah perkeretaapian Indonesia dan kenali jenis-jenis kereta yang melayani negeri ini.</p>
+    <a class="btn" href="#jenis">Jelajahi jenis kereta</a>
+  </div>
+  <a class="down" href="#jenis" aria-label="Gulir ke bawah"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+  <div class="scene" aria-hidden="true"><div class="run" id="runTrain"></div><div class="track"></div></div>
+</div>
+
+<section id="jenis"><div class="wrap">
+<div class="showcase in" id="koleksi" aria-live="polite">
+    <div class="copy">
+      <div class="eyebrow" id="eyebrow"></div>
+      <div class="count"><b id="cur">01</b> / <span id="tot">10</span></div>
+      <h2 class="jt" id="title"></h2>
+      <p class="sub" id="sub"></p>
+      <p class="ov" id="ov"></p>
+      <div class="det" id="det"></div>
+      <div class="fact" id="fact"></div>
+      <div class="ctl">
+        <button class="nb" id="prev" aria-label="Sebelumnya" title="Sebelumnya (←)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m7 7-7-7 7-7"/></svg></button>
+        <button class="nb next" id="next" aria-label="Berikutnya" title="Berikutnya (→)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+        <span class="hint">Tombol ← → atau geser gambar</span>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="top"><span id="kai"></span><span>Ilustrasi 3D</span></div>
+      <div class="render"><svg id="svg" viewBox="0 0 900 460" role="img"></svg></div>
+      <div class="bot"><span id="cap"></span><span id="fig"></span></div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="prog"><span>Progres</span><div class="ptrack"><div id="bar"></div></div></div>
+    <div class="dots" id="dots" aria-label="Pilih jenis kereta"></div>
+    <div class="note">Jejak Rel Indonesia</div>
+  </div>
+</div></section>
+
+<section id="sejarah">
+  <div class="wrap">
+    <h2>Sejarah singkat</h2>
+    <p class="lead">Setiap titik di jalur ini adalah satu babak perjalanan kereta api Indonesia.</p>
+    <ol class="line">
+      <div class="rail-progress-beam" id="railBeam" aria-hidden="true"></div>
+      <li>
+        <div class="tl-card">
+          <time>1864</time>
+          <h3>Pembangunan jalur pertama</h3>
+          <p>Pembangunan jalur Semarang–Tanggung dimulai di masa Hindia Belanda. Jalur ini mulai beroperasi pada 1867 dan menjadi awal perkeretaapian di Indonesia.</p>
+        </div>
+        <figure class="tl-media">
+          <div class="tl-media-img">
+            <span class="tl-media-tag">Arsip 1867 • NISM</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/KITLV%2019212%20-%20Station%20te%20Semarang,%20het%20eerste%20station%20van%20de%20Nederlandsch-Indische%20Spoorweg%20Maatschappij,%20gebouwd%20in%201867.jpg?width=800" alt="Stasiun pertama Semarang NIS yang dibangun pada 1867" loading="lazy">
+          </div>
+          <figcaption>Stasiun Samarang NIS (1867), titik awal operasional jalur kereta api pertama Semarang–Tanggung.</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <div class="tl-card">
+          <time>1875</time>
+          <h3>Staatsspoorwegen</h3>
+          <p>Pemerintah kolonial membangun jaringan negara, dan jalur terus meluas di Jawa serta Sumatra.</p>
+        </div>
+        <figure class="tl-media">
+          <div class="tl-media-img">
+            <span class="tl-media-tag">Arsip Kolonial • SS</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/SS%202-6-0T%20on%20bridge%20near%20Malang.jpg?width=800" alt="Lokomotif uap Staatsspoorwegen melintasi jembatan kereta di dekat Malang" loading="lazy">
+          </div>
+          <figcaption>Lokomotif uap milik Staatsspoorwegen (SS) melintasi jembatan di lintas Malang, Jawa Timur.</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <div class="tl-card">
+          <time>1945</time>
+          <h3>Diambil alih Indonesia</h3>
+          <p>Pada 28 September 1945, para pekerja mengambil alih kereta api dari Jepang. Tanggal ini diperingati sebagai Hari Kereta Api.</p>
+        </div>
+        <figure class="tl-media">
+          <div class="tl-media-img">
+            <span class="tl-media-tag">Warisan Sejarah</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kereta%20penumpang%20Djoko%20Kendil%20yang%20merupakan%20kereta%20penumpang%20buatan%20tahun%201938..jpg?width=800" alt="Kereta bersejarah Djoko Kendil buatan tahun 1938" loading="lazy">
+          </div>
+          <figcaption>Kereta inspeksi bersejarah Djoko Kendil (buatan 1938) yang menjadi saksi era peralihan perkeretaapian nasional.</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <div class="tl-card">
+          <time>1950–1990</time>
+          <h3>Dari DKA ke Perumka</h3>
+          <p>Pengelola berganti bentuk: DKA, PNKA, PJKA, lalu Perumka pada 1990.</p>
+        </div>
+        <figure class="tl-media">
+          <div class="tl-media-img">
+            <span class="tl-media-tag">Era PJKA / Perumka</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kebayoran%20PJKA.png?width=800" alt="Papan nama Stasiun Kebayoran era Perusahaan Jawatan Kereta Api (PJKA)" loading="lazy">
+          </div>
+          <figcaption>Papan identitas Stasiun Kebayoran pada masa Perusahaan Jawatan Kereta Api (PJKA).</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <div class="tl-card">
+          <time>1998</time>
+          <h3>Menjadi persero</h3>
+          <p>Perumka berubah menjadi PT Kereta Api (Persero), dan di tahun-tahun berikutnya dikenal sebagai PT Kereta Api Indonesia (KAI).</p>
+        </div>
+        <figure class="tl-media">
+          <div class="tl-media-img">
+            <span class="tl-media-tag">Era Modern KAI</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Diesel%20locomotive%20CC%20203%2022%20at%20Gambir%20Station.jpg?width=800" alt="Lokomotif CC 203 melayani kereta jarak jauh di Stasiun Gambir" loading="lazy">
+          </div>
+          <figcaption>Lokomotif CC 203 melayani perjalanan kereta api eksekutif di Stasiun Gambir, Jakarta.</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <div class="tl-card">
+          <time>2017–2018</time>
+          <h3>Kereta bandara dan LRT</h3>
+          <p>Kereta Bandara Soekarno-Hatta beroperasi akhir 2017, disusul LRT Sumatera Selatan di Palembang pada 2018.</p>
+        </div>
+        <figure class="tl-media">
+          <div class="tl-media-img">
+            <span class="tl-media-tag">Integrasi Bandara</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kereta%20Api%20Bandara.jpg?width=800" alt="Rangkaian Kereta Api Bandara di Indonesia" loading="lazy">
+          </div>
+          <figcaption>Rangkaian Kereta Api Bandara yang menghubungkan pusat kota langsung menuju bandara.</figcaption>
+        </figure>
+      </li>
+
+      <li>
+        <div class="tl-card">
+          <time>2023</time>
+          <h3>LRT Jabodebek dan Whoosh</h3>
+          <p>LRT Jabodebek dan Kereta Cepat Jakarta–Bandung Whoosh mulai melayani penumpang.</p>
+        </div>
+        <figure class="tl-media">
+          <div class="tl-media-img">
+            <span class="tl-media-tag">Kereta Cepat • Whoosh</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Whoosh%20High-speed%20Train%20in%20Tegalluar.jpg?width=800" alt="Kereta Cepat Jakarta-Bandung Whoosh di Stasiun Tegalluar" loading="lazy">
+          </div>
+          <figcaption>Rangkaian Kereta Cepat Jakarta–Bandung Whoosh (KCIC400AF) bersiap di Stasiun Tegalluar.</figcaption>
+        </figure>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="katalog">
+  <div class="wrap">
+    <h2>Daftar stasiun</h2>
+    <p class="lead">Pilih provinsi atau cari nama stasiun dan kota. Klik kartu untuk melihat lokasinya di peta. Daftar ini memuat stasiun di Jawa dan Sumatra, tempat jaringan KAI beroperasi, dan belum mencakup semua stasiun.</p>
+    <div class="tools">
+      <input id="cari" type="search" placeholder="Cari stasiun atau kota" aria-label="Cari stasiun">
+      <div class="chips" id="chips" role="group" aria-label="Filter provinsi"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="kosong" id="kosong" hidden>Tidak ada stasiun yang cocok. Coba kata kunci atau provinsi lain.</p>
+  </div>
+</section>
+</main>
+
+<dialog id="dlg"><div class="dlg" id="dlgIsi"></div></dialog>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <!-- Kolom 1: Identitas Proyek -->
+      <div>
+        <a class="ft-brand" href="#beranda">
+          Jejak Rel Indonesia
+          <span class="ft-badge">Katalog</span>
+        </a>
+        <p style="margin:0 0 12px; line-height:1.6;">
+          Ensiklopedia visual sejarah dan ragam armada perkeretaapian di Indonesia.
+        </p>
+        <p style="margin:0; font-size:0.84rem; color:#9db0cc; background:#ffffff0d; padding:10px 12px; border-radius:8px; border-left:3px solid var(--orange);">
+          <strong>Catatan:</strong> Proyek independen untuk edukasi dan portofolio, bukan situs resmi PT Kereta Api Indonesia (Persero). Ilustrasi kereta digambar sendiri dengan terinspirasi ciri tampilan kereta KAI, bukan gambar atau logo resmi.
+        </p>
+      </div>
+
+      <!-- Kolom 2: Navigasi Halaman -->
+      <div>
+        <h4>Jelajahi</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#jenis">Jenis Kereta Api</a></li>
+          <li><a href="#sejarah">Sejarah Perkeretaapian</a></li>
+          <li><a href="#katalog">Daftar Stasiun</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: Kanal Resmi KAI -->
+      <div>
+        <h4>Kanal Resmi KAI</h4>
+        <ul>
+          <li><a href="https://www.kai.id" target="_blank" rel="noopener noreferrer">Situs Resmi KAI (kai.id) ↗</a></li>
+          <li><a href="https://booking.kai.id" target="_blank" rel="noopener noreferrer">Pemesanan Tiket Online ↗</a></li>
+          <li><a href="https://www.kai.id/layanan" target="_blank" rel="noopener noreferrer">Informasi Layanan &amp; Rute ↗</a></li>
+          <li><a href="https://commuterline.id" target="_blank" rel="noopener noreferrer">KAI Commuter ↗</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 4: Kontak Layanan Resmi KAI -->
+      <div class="ft-kontak">
+        <h4>Layanan Pelanggan KAI</h4>
+        <p>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Contact Center: <strong>121 / (021) 121</strong></span>
+        </p>
+        <p>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>Email: <strong>cs@kai.id</strong></span>
+        </p>
+        <p>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Kantor Pusat: Jl. Perintis Kemerdekaan No. 1, Bandung 40117</span>
+        </p>
+        <div class="ft-sosmed" aria-label="Media Sosial Resmi KAI">
+          <a href="https://www.instagram.com/kai121_" target="_blank" rel="noopener noreferrer" aria-label="Instagram KAI121">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://x.com/KAI121" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter KAI121">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@keretaapikita" target="_blank" rel="noopener noreferrer" aria-label="YouTube Kereta Api Kita">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ft-bottom">
+    <div class="wrap">
+      <span>&copy; 2026 Jejak Rel Indonesia. Dibuat oleh <strong>WebKita</strong>. Data bersifat ringkasan umum; periksa jadwal terbaru di kanal resmi KAI.</span>
+      <a class="ft-top" href="#beranda">Kembali ke atas ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Data stasiun: tambah atau ubah item di sini, tampilan akan ikut berubah.
+const STASIUN = [
+  {"nama": "Stasiun Gambir", "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Stasiun%20Gambir%20-%20panoramio.jpg?width=800", "kota": "Jakarta Pusat", "prov": "DKI Jakarta", "pulau": "Jawa", "info": "Stasiun utama kereta antarkota di pusat Jakarta, dekat Monas."},
+  {"nama": "Stasiun Pasar Senen", "kota": "Jakarta Pusat", "prov": "DKI Jakarta", "pulau": "Jawa", "info": "Salah satu stasiun besar kereta antarkota di Jakarta."},
+  {"nama": "Stasiun Jakarta Kota", "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Kebayoran%20PJKA.png?width=800", "kota": "Jakarta Barat", "prov": "DKI Jakarta", "pulau": "Jawa", "info": "Stasiun bersejarah di kawasan Kota Tua, dikenal juga dengan sebutan Beos."},
+  {"nama": "Stasiun Manggarai", "kota": "Jakarta Selatan", "prov": "DKI Jakarta", "pulau": "Jawa", "info": "Simpul transit penting jalur KRL di Jakarta."},
+  {"nama": "Stasiun Tanah Abang", "kota": "Jakarta Pusat", "prov": "DKI Jakarta", "pulau": "Jawa", "info": "Stasiun KRL yang dekat dengan pusat grosir Tanah Abang."},
+  {"nama": "Stasiun Halim", "kota": "Jakarta Timur", "prov": "DKI Jakarta", "pulau": "Jawa", "info": "Stasiun kereta cepat Whoosh di Jakarta, dekat Bandara Halim Perdanakusuma."},
+  {"nama": "Stasiun Bogor", "kota": "Kota Bogor", "prov": "Jawa Barat", "pulau": "Jawa", "info": "Stasiun di ujung jalur KRL Jakarta–Bogor."},
+  {"nama": "Stasiun Bandung", "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Stasiun%20Bandung%202020.jpg?width=800", "kota": "Kota Bandung", "prov": "Jawa Barat", "pulau": "Jawa", "info": "Stasiun utama Kota Bandung untuk kereta antarkota."},
+  {"nama": "Stasiun Tegalluar Summarecon", "kota": "Kabupaten Bandung", "prov": "Jawa Barat", "pulau": "Jawa", "info": "Stasiun akhir kereta cepat Whoosh di wilayah Bandung."},
+  {"nama": "Stasiun Cirebon (Kejaksan)", "kota": "Kota Cirebon", "prov": "Jawa Barat", "pulau": "Jawa", "info": "Stasiun utama Kota Cirebon di lintas utara Jawa."},
+  {"nama": "Stasiun Semarang Tawang", "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Stasiun%20Semarang%20Tawang.jpg?width=800", "kota": "Kota Semarang", "prov": "Jawa Tengah", "pulau": "Jawa", "info": "Stasiun bersejarah bergaya kolonial di kawasan Kota Lama."},
+  {"nama": "Stasiun Semarang Poncol", "kota": "Kota Semarang", "prov": "Jawa Tengah", "pulau": "Jawa", "info": "Stasiun kereta antarkota di Semarang."},
+  {"nama": "Stasiun Solo Balapan", "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Stasiun%20Solo%20Balapan%202025.jpg?width=800", "kota": "Kota Surakarta", "prov": "Jawa Tengah", "pulau": "Jawa", "info": "Stasiun utama Kota Surakarta (Solo)."},
+  {"nama": "Stasiun Purwosari", "kota": "Kota Surakarta", "prov": "Jawa Tengah", "pulau": "Jawa", "info": "Stasiun di Solo yang juga menjadi titik berangkat kereta wisata uap Jaladara."},
+  {"nama": "Stasiun Purwokerto", "kota": "Kabupaten Banyumas", "prov": "Jawa Tengah", "pulau": "Jawa", "info": "Stasiun besar di Jawa Tengah bagian barat daya."},
+  {"nama": "Stasiun Yogyakarta (Tugu)", "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Stasiun%20DI.%20Yogyakarta.jpg?width=800", "kota": "Kota Yogyakarta", "prov": "DI Yogyakarta", "pulau": "Jawa", "info": "Stasiun utama Yogyakarta, dekat kawasan Malioboro."},
+  {"nama": "Stasiun Lempuyangan", "kota": "Kota Yogyakarta", "prov": "DI Yogyakarta", "pulau": "Jawa", "info": "Salah satu stasiun tertua di Yogyakarta."},
+  {"nama": "Stasiun Surabaya Gubeng", "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Stasiun%20Surabaya%20Gubeng.JPG?width=800", "kota": "Kota Surabaya", "prov": "Jawa Timur", "pulau": "Jawa", "info": "Salah satu stasiun besar Surabaya untuk kereta antarkota."},
+  {"nama": "Stasiun Surabaya Pasar Turi", "kota": "Kota Surabaya", "prov": "Jawa Timur", "pulau": "Jawa", "info": "Stasiun besar di Surabaya yang melayani lintas utara Jawa."},
+  {"nama": "Stasiun Malang (Kota Baru)", "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Stasiun%20Malang%202019.jpg?width=800", "kota": "Kota Malang", "prov": "Jawa Timur", "pulau": "Jawa", "info": "Stasiun utama Kota Malang."},
+  {"nama": "Stasiun Banyuwangi Baru", "kota": "Kabupaten Banyuwangi", "prov": "Jawa Timur", "pulau": "Jawa", "info": "Stasiun di ujung timur Pulau Jawa, dekat Pelabuhan Ketapang."},
+  {"nama": "Stasiun Medan", "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/STASIUN%20MEDAN%202021.jpg?width=800", "kota": "Kota Medan", "prov": "Sumatera Utara", "pulau": "Sumatra", "info": "Stasiun utama Kota Medan."},
+  {"nama": "Stasiun Kualanamu", "kota": "Kabupaten Deli Serdang", "prov": "Sumatera Utara", "pulau": "Sumatra", "info": "Stasiun di Bandara Internasional Kualanamu, terhubung ke Medan lewat kereta bandara."},
+  {"nama": "Stasiun Binjai", "kota": "Kota Binjai", "prov": "Sumatera Utara", "pulau": "Sumatra", "info": "Stasiun di Kota Binjai, tetangga Kota Medan."},
+  {"nama": "Stasiun Tebing Tinggi", "kota": "Kota Tebing Tinggi", "prov": "Sumatera Utara", "pulau": "Sumatra", "info": "Stasiun di persimpangan jalur Sumatra Utara."},
+  {"nama": "Stasiun Rantau Prapat", "kota": "Kabupaten Labuhanbatu", "prov": "Sumatera Utara", "pulau": "Sumatra", "info": "Stasiun di Kabupaten Labuhanbatu, Sumatra Utara."},
+  {"nama": "Stasiun Padang", "kota": "Kota Padang", "prov": "Sumatera Barat", "pulau": "Sumatra", "info": "Stasiun di Kota Padang, Sumatra Barat."},
+  {"nama": "Stasiun Kertapati", "kota": "Kota Palembang", "prov": "Sumatera Selatan", "pulau": "Sumatra", "info": "Stasiun utama kereta antarkota di Palembang."},
+  {"nama": "Stasiun LRT Jakabaring", "kota": "Kota Palembang", "prov": "Sumatera Selatan", "pulau": "Sumatra", "info": "Stasiun LRT Sumatera Selatan di kawasan Jakabaring."},
+  {"nama": "Stasiun Tanjungkarang", "kota": "Kota Bandar Lampung", "prov": "Lampung", "pulau": "Sumatra", "info": "Stasiun utama Kota Bandar Lampung."}
+];
+const $ = id => document.getElementById(id);
+const wilayah = ["Semua", ...new Set(STASIUN.map(s => s.prov))];
+let aktif = "Semua";
+const kueri = s => encodeURIComponent(`${s.nama}, ${s.kota}, ${s.prov}, Indonesia`);
+
+function tampil(){
+  const q = $("cari").value.trim().toLowerCase();
+  const hasil = STASIUN.filter(s =>
+    (aktif === "Semua" || s.prov === aktif) &&
+    (s.nama + " " + s.kota + " " + s.prov).toLowerCase().includes(q));
+  $("grid").innerHTML = hasil.map((s, idx) => {
+    const i = STASIUN.indexOf(s);
+    const delay = Math.min(idx * 28, 360);
+    return `<button class="tk" style="animation-delay:${delay}ms" data-i="${i}"><small>${s.prov}</small><h3>${s.nama}</h3><p class="rute">${s.kota} · ${s.pulau}</p></button>`;
+  }).join("");
+  $("kosong").hidden = hasil.length > 0;
+}
+
+$("chips").innerHTML = wilayah.map(k => `<button class="chip" aria-pressed="${k===aktif}">${k}</button>`).join("");
+function setKat(k){
+  aktif = k;
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.textContent === k));
+  tampil();
+}
+$("chips").addEventListener("click", e => {
+  const b = e.target.closest(".chip");
+  if(b) setKat(b.textContent);
+});
+$("cari").addEventListener("input", tampil);
+
+// Klik kartu: tampilkan foto asli stasiun + peta lokasi stasiun
+function setStationPhoto(imgEl, captionEl, station) {
+  const queryTitle = encodeURIComponent(station.nama.replace(/\s*\([^)]*\)/g, "").trim() + " Indonesia");
+  const fallbackSrc = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(station.nama)}.jpg?width=800`;
+  const primarySrc = station.foto || fallbackSrc;
+
+  imgEl.src = primarySrc;
+  imgEl.alt = `Foto asli ${station.nama} di ${station.kota}`;
+  captionEl.textContent = `Foto ${station.nama} (${station.kota}, ${station.prov})`;
+
+  imgEl.onerror = function() {
+    if (this.dataset.step !== "1" && station.foto) {
+      this.dataset.step = "1";
+      this.src = fallbackSrc;
+      return;
+    }
+    if (this.dataset.step !== "2") {
+      this.dataset.step = "2";
+      fetch(`https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=${queryTitle}&format=json&origin=*`)
+        .then(r => r.json())
+        .then(data => {
+          const hits = (data && data.query && data.query.search) || [];
+          const found = hits.find(h => /\.(jpe?g|png|webp)$/i.test(h.title));
+          if (found) {
+            const cleanName = found.title.replace(/^File:/i, "");
+            this.src = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(cleanName)}?width=800`;
+          } else {
+            this.closest(".dlg-photo-wrap").style.display = "none";
+          }
+        })
+        .catch(() => {
+          this.closest(".dlg-photo-wrap").style.display = "none";
+        });
+    }
+  };
+}
+
+$("grid").addEventListener("click", e => {
+  const b = e.target.closest(".tk"); if(!b) return;
+  const s = STASIUN[b.dataset.i], q = kueri(s);
+  $("dlgIsi").innerHTML = `<small>${s.prov} · ${s.pulau}</small><h3>${s.nama}</h3>
+    <div class="dlg-tabs" role="tablist" aria-label="Tampilan foto dan peta">
+      <button type="button" class="dlg-tab" id="tabFoto" role="tab" aria-selected="true">Foto Stasiun</button>
+      <button type="button" class="dlg-tab" id="tabPeta" role="tab" aria-selected="false">Peta Lokasi</button>
+    </div>
+    <div class="dlg-photo-wrap" id="boxFoto">
+      <span class="dlg-photo-badge">Foto Asli Stasiun</span>
+      <img id="dlgImg" loading="lazy" alt="">
+      <div class="dlg-photo-caption" id="dlgCaption"></div>
+    </div>
+    <div id="boxPeta" hidden>
+      <iframe loading="lazy" title="Peta ${s.nama}" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${q}&z=16&output=embed"></iframe>
+    </div>
+    <dl><dt>Kota</dt><dd>${s.kota}</dd><dt>Provinsi</dt><dd>${s.prov}</dd></dl>
+    <p>${s.info}</p>
+    <div class="aksi"><a class="peta" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener noreferrer">Buka di Google Maps ↗</a><button id="tutup">Tutup</button></div>`;
+
+  setStationPhoto($("dlgImg"), $("dlgCaption"), s);
+
+  const tabFoto = $("tabFoto"), tabPeta = $("tabPeta"), boxFoto = $("boxFoto"), boxPeta = $("boxPeta");
+  tabFoto.onclick = () => {
+    tabFoto.setAttribute("aria-selected", "true");
+    tabPeta.setAttribute("aria-selected", "false");
+    boxFoto.hidden = false;
+    boxPeta.hidden = true;
+  };
+  tabPeta.onclick = () => {
+    tabFoto.setAttribute("aria-selected", "false");
+    tabPeta.setAttribute("aria-selected", "true");
+    boxFoto.hidden = true;
+    boxPeta.hidden = false;
+  };
+
+  $("dlg").showModal();
+  $("tutup").onclick = () => $("dlg").close();
+});
+$("dlg").addEventListener("click", e => { if(e.target === $("dlg")) $("dlg").close(); });
+
+$("theme").onclick = () => {
+  const btn = $("theme");
+  btn.classList.remove("spin");
+  void btn.offsetWidth;
+  btn.classList.add("spin");
+  const r = document.documentElement;
+  const gelap = getComputedStyle(r).getPropertyValue("--bg").trim() === "#0e1626";
+  r.dataset.theme = gelap ? "light" : "dark";
+};
+
+// ===== Showcase 10 jenis kereta (ilustrasi bergaya KAI) =====
+(function(){
+const collection = [
+ {id:'01',eyebrow:'RAILWAY POWER SYSTEM',title:'LOKO<span class="accent">MOTIF</span>',subtitle:'The driving force behind every railway journey.',overview:'Lokomotif adalah kendaraan rel bertenaga yang digunakan untuk menarik atau mendorong rangkaian kereta. Sumber tenaganya dapat berasal dari mesin diesel, listrik, atau uap. Dalam operasi kereta konvensional, lokomotif menyediakan gaya traksi yang menggerakkan rangkaian.',function:'Menghasilkan gaya tarik atau dorong untuk memindahkan rangkaian, serta menyediakan sistem kendali dan pengereman sesuai desainnya.',character:'Umumnya memiliki kabin masinis, bogie atau susunan roda penggerak, sistem traksi, dan perangkat penghubung ke rangkaian.',technology:'Lokomotif diesel-elektrik memakai mesin diesel untuk menggerakkan generator/alternator yang memasok motor traksi. Lokomotif listrik mengambil energi dari sumber listrik eksternal.',examples:'Contoh: lokomotif diesel elektrik seri CC 201, CC 203, dan CC 206 yang digunakan di Indonesia.',fact:'Tidak semua lokomotif memiliki mesin diesel. Ada lokomotif listrik yang mengambil daya dari jaringan listrik dan lokomotif uap yang memanfaatkan tekanan uap.',visual:'DIESEL-ELECTRIC / LOCOMOTIVE',caption:'POWER · TRACTION · CONTROL',kind:'loco',colors:['#1768a8','#46c6ee']},
+ {id:'02',eyebrow:'PASSENGER TRANSPORT',title:'PASSENGER<br><span class="accent">COACH</span>',subtitle:'A moving space designed around the passenger.',overview:'Kereta penumpang adalah kendaraan rel yang dirancang untuk membawa orang dalam perjalanan kereta api. Dalam rangkaian yang ditarik lokomotif, kendaraan ini biasanya disebut kereta atau coach. Istilah dan susunan interiornya dapat berbeda sesuai layanan dan operator.',function:'Menyediakan ruang perjalanan bagi penumpang, termasuk tempat duduk, akses naik-turun, serta fasilitas pendukung sesuai kelas layanan.',character:'Memiliki ruang penumpang, pintu, jendela, tempat duduk, sistem penerangan, dan perangkat keselamatan. Sebagian dilengkapi toilet atau fasilitas khusus.',technology:'Dapat dilengkapi sistem HVAC, pengereman pneumatik, pintu otomatis, informasi perjalanan, dan suplai listrik untuk fasilitas di dalam kereta.',examples:'Contoh layanan: kereta kelas ekonomi, bisnis, eksekutif, kereta tidur, dan kereta wisata.',fact:'Satu rangkaian kereta penumpang dapat terdiri dari beberapa coach dengan konfigurasi tempat duduk dan fasilitas yang berbeda.',visual:'PASSENGER SERVICE / COACH',caption:'COMFORT · JOURNEY · SERVICE',kind:'coach',colors:['#1b5e91','#50b9dc']},
+ {id:'03',eyebrow:'RAIL FREIGHT LOGISTICS',title:'FREIGHT<br><span class="accent">WAGON</span>',subtitle:'Moving materials, goods, and industries across distance.',overview:'Gerbong barang adalah kendaraan rel yang digunakan untuk mengangkut muatan. Bentuk dan konstruksinya disesuaikan dengan karakter barang, cara pemuatan, perlindungan muatan, serta kebutuhan bongkar-muat.',function:'Mengangkut komoditas dalam jumlah besar secara efisien melalui jaringan rel, mulai dari bahan tambang hingga barang dalam kontainer.',character:'Memiliki desain yang bervariasi, seperti bak terbuka, tangki, dinding tertutup, lantai datar, atau wadah khusus. Umumnya tidak memiliki ruang penumpang.',technology:'Desain dapat mencakup sistem bogie, rem udara, pintu bongkar, katup tangki, pengunci kontainer, dan struktur penahan beban.',examples:'Jenis umum: flat wagon, box wagon, hopper wagon, tank wagon, dan container wagon.',fact:'Gerbong hopper dirancang agar muatan curah seperti batu bara atau biji-bijian dapat dikeluarkan melalui pintu di bagian bawah.',visual:'FREIGHT LOGISTICS / WAGON',caption:'CARGO · CAPACITY · DISTRIBUTION',kind:'freight',colors:['#53677c','#91b4ca']},
+ {id:'04',eyebrow:'ELECTRIC MULTIPLE UNIT',title:'ELECTRIC<br><span class="accent">TRAIN</span>',subtitle:'Electric power. Connected units. Urban mobility.',overview:'Electric Multiple Unit (EMU) adalah rangkaian kereta yang memiliki motor traksi pada satu atau beberapa kendaraan dalam rangkaian. KRL merupakan istilah yang umum digunakan di Indonesia untuk layanan kereta rel listrik, terutama komuter perkotaan.',function:'Mengangkut penumpang dengan memanfaatkan tenaga listrik, umumnya untuk layanan komuter atau antarkota dengan pola operasi yang intensif.',character:'Terdiri dari beberapa unit yang saling terhubung. Ruang kabin pengemudi dapat berada di ujung rangkaian, sementara peralatan traksi tersebar pada unit tertentu.',technology:'Energi listrik diperoleh dari sistem suplai seperti listrik aliran atas atau rel ketiga, kemudian diolah oleh peralatan traksi untuk menggerakkan motor.',examples:'Contoh: rangkaian KRL Commuter Line di wilayah Jabodetabek dan berbagai sistem EMU di negara lain.',fact:'Berbeda dari kereta lokomotif konvensional, EMU tidak selalu membutuhkan satu lokomotif terpisah untuk menarik seluruh rangkaian.',visual:'ELECTRIC MULTIPLE UNIT / EMU',caption:'ELECTRIC · CONNECTED · URBAN',kind:'emu',colors:['#146b83','#42d5e8']},
+ {id:'05',eyebrow:'HIGH-SPEED RAIL SYSTEM',title:'HIGH-SPEED<br><span class="accent">TRAIN</span>',subtitle:'Engineering motion at extraordinary velocity.',overview:'Kereta cepat adalah sistem perkeretaapian yang dirancang untuk beroperasi pada kecepatan tinggi di jalur dan infrastruktur yang memenuhi persyaratan teknis khusus. Kinerja kereta cepat bergantung pada desain kendaraan, jalur, persinyalan, dan sistem operasional.',function:'Menyediakan perjalanan antarkota dengan waktu tempuh lebih singkat dan kapasitas angkut penumpang yang besar.',character:'Bentuk hidung aerodinamis, bodi ringan namun kuat, sistem bogie khusus, serta desain yang mempertimbangkan stabilitas dan kenyamanan pada kecepatan tinggi.',technology:'Menggunakan sistem traksi listrik, persinyalan dan kendali kereta modern, jalur dengan geometri presisi, serta sistem keselamatan terintegrasi.',examples:'Contoh: Whoosh di Indonesia, Shinkansen di Jepang, dan berbagai layanan high-speed rail di Eropa dan Asia.',fact:'Kereta cepat bukan hanya kendaraan yang mampu melaju kencang; jalur, persinyalan, pasokan daya, dan prosedur keselamatan merupakan bagian dari satu sistem.',visual:'HIGH-SPEED RAIL / ELECTRIC',caption:'SPEED · AERODYNAMICS · PRECISION',kind:'speed',colors:['#1767c3','#61d9ff']},
+ {id:'06',eyebrow:'RAILWAY HERITAGE',title:'STEAM<br><span class="accent">LOCOMOTIVE</span>',subtitle:'The age of steam that shaped the railway era.',overview:'Lokomotif uap merupakan lokomotif yang menggunakan energi panas untuk menghasilkan uap bertekanan. Uap tersebut menggerakkan piston dan mekanisme batang penggerak yang memutar roda lokomotif.',function:'Mengubah energi panas dari pembakaran bahan bakar menjadi gerak mekanis untuk menarik rangkaian kereta.',character:'Umumnya memiliki ketel uap, tungku pembakaran, silinder, piston, batang penggerak, roda, serta tender pada banyak desain.',technology:'Air dipanaskan di dalam ketel hingga menghasilkan uap. Uap dialirkan ke silinder untuk mendorong piston, lalu gerak bolak-balik diteruskan ke roda melalui batang penggerak.',examples:'Lokomotif uap pernah menjadi tenaga utama kereta api sebelum lokomotif diesel dan listrik berkembang luas. Kini banyak dipelihara sebagai warisan sejarah dan wisata.',fact:'Lokomotif uap menjadi bagian penting dari perkembangan transportasi dan industrialisasi pada abad ke-19 dan awal abad ke-20.',visual:'STEAM POWER / HERITAGE SERIES',caption:'HISTORY · STEAM · MECHANICAL',kind:'steam',colors:['#6d5544','#d8a66b']},
+ {id:'07',eyebrow:'DIESEL MULTIPLE UNIT',title:'DIESEL<br><span class="accent">MULTIPLE UNIT</span>',subtitle:'Self-propelled rail units powered by diesel engines.',overview:'Diesel Multiple Unit (DMU) adalah rangkaian kendaraan rel yang menggunakan mesin diesel sebagai sumber tenaga dan memiliki sistem penggerak pada satu atau beberapa unit. DMU dapat beroperasi tanpa lokomotif penarik terpisah.',function:'Melayani angkutan penumpang pada jalur yang belum menggunakan elektrifikasi atau pada layanan yang sesuai dengan karakteristik operasionalnya.',character:'Mesin dan perangkat penggerak ditempatkan pada unit tertentu dalam rangkaian. Konfigurasi kabin, mesin, dan kapasitas berbeda menurut desain.',technology:'Mesin diesel memasok tenaga mekanis atau listrik, bergantung pada rancangan sistem transmisi dan traksi yang digunakan.',examples:'DMU digunakan pada berbagai layanan regional dan komuter di sejumlah negara, termasuk kereta diesel antarkota.',fact:'Istilah DMU menjelaskan konfigurasi rangkaian yang memiliki tenaga penggerak sendiri, bukan sekadar kereta yang kebetulan memakai bahan bakar diesel.',visual:'DIESEL MULTIPLE UNIT / DMU',caption:'DIESEL · SELF-PROPELLED · REGIONAL',kind:'dmu',colors:['#276b70','#7ad0b7']},
+ {id:'08',eyebrow:'RAILWAY ENGINEERING',title:'SPECIAL<br><span class="accent">VEHICLES</span>',subtitle:'The technical fleet that keeps railways running.',overview:'Kendaraan khusus perkeretaapian adalah sarana yang dirancang untuk tugas teknis di luar layanan penumpang atau angkutan barang reguler. Kendaraan ini mendukung inspeksi, pengukuran, konstruksi, dan pemeliharaan prasarana.',function:'Memeriksa kondisi jalur, mengukur geometri rel, melakukan perawatan, serta membantu pekerjaan teknis dan keselamatan operasi.',character:'Bentuknya sangat beragam, mulai dari kendaraan inspeksi berkecepatan rendah hingga mesin perawatan jalur berukuran besar.',technology:'Dapat dilengkapi sensor pengukuran, kamera, alat ukur geometri rel, perangkat pengangkat, penggiling rel, atau sistem pemadat ballast.',examples:'Contoh: track recording car, rail grinder, ballast tamper, dan kendaraan inspeksi jalur.',fact:'Sebagian kendaraan ukur dapat merekam kondisi rel dan jalur untuk membantu tim prasarana menentukan kebutuhan perawatan.',visual:'MAINTENANCE & INSPECTION',caption:'INSPECT · MAINTAIN · PROTECT',kind:'special',colors:['#b36b25','#f2bd65']},
+ {id:'09',eyebrow:'ONBOARD PASSENGER SERVICE',title:'DINING<br><span class="accent">CAR</span>',subtitle:'A dedicated space for dining during the journey.',overview:'Kereta makan atau dining car adalah kendaraan dalam rangkaian kereta penumpang yang menyediakan layanan makanan dan minuman. Desainnya disesuaikan dengan konsep pelayanan operator dan durasi perjalanan.',function:'Menyediakan fasilitas makan dan minum bagi penumpang selama perjalanan, baik melalui area restoran maupun layanan makanan yang disajikan ke kursi.',character:'Dapat memiliki meja makan, kursi, area pelayanan, dapur atau pantry, penyimpanan, serta sistem ventilasi dan keselamatan yang sesuai.',technology:'Perlengkapan dapat mencakup sistem kelistrikan untuk peralatan dapur, pendingin, air bersih, pengelolaan limbah, dan sistem keselamatan.',examples:'Kereta makan pada rangkaian jarak jauh, dining car pada kereta wisata, serta layanan restoran pada kereta tertentu.',fact:'Tidak semua kereta penumpang memiliki dining car. Pada beberapa layanan, makanan disediakan melalui pantry atau layanan bergerak.',visual:'ONBOARD HOSPITALITY / DINING',caption:'HOSPITALITY · SERVICE · JOURNEY',kind:'dining',colors:['#8a493f','#e6a17e']},
+ {id:'10',eyebrow:'RAILWAY SUPPORT SYSTEM',title:'OPERATIONAL<br><span class="accent">CARS</span>',subtitle:'Supporting the people and systems behind rail operations.',overview:'Kereta operasional dan pendukung mencakup kendaraan yang digunakan untuk kebutuhan layanan atau kegiatan internal operator, bukan sebagai sarana utama angkutan penumpang reguler maupun barang komersial.',function:'Mendukung kebutuhan operasional seperti membawa perlengkapan, bagasi, personel, atau peralatan khusus sesuai tugas kendaraan.',character:'Konfigurasi interior dan eksterior dibuat berdasarkan kebutuhan tugas. Sebagian kendaraan dapat berupa kereta bagasi, kereta inspeksi tertentu, atau kereta dinas.',technology:'Perlengkapan bergantung pada fungsi, seperti ruang penyimpanan, rak peralatan, sistem komunikasi, atau perangkat pendukung pekerjaan.',examples:'Contoh: kereta bagasi, kereta dinas, kereta pembangkit, dan kendaraan pendukung operasional tertentu.',fact:'Nama dan klasifikasi kereta pendukung dapat berbeda antaroperator dan negara, sehingga fungsi kendaraan lebih penting daripada sekadar namanya.',visual:'OPERATIONAL SUPPORT / RAIL',caption:'SUPPORT · EQUIPMENT · OPERATIONS',kind:'support',colors:['#405e83','#91bce2']}
+];
+
+// Teks berbahasa Indonesia untuk tiap slide (menimpa teks asli yang berbahasa Inggris)
+const META = [
+ {title:'LOKO<span class="accent">MOTIF</span>',eyebrow:'Tenaga penggerak',subtitle:'Penarik rangkaian di lintas jarak jauh dan angkutan barang.',kai:'Contoh di KAI: CC 201, CC 203, CC 206',caption:'Tenaga · Traksi · Kendali'},
+ {title:'KERETA<br><span class="accent">PENUMPANG</span>',eyebrow:'Layanan penumpang',subtitle:'Ruang perjalanan yang dirancang untuk kenyamanan penumpang.',kai:'Kelas Eksekutif, Bisnis, Ekonomi',caption:'Nyaman · Perjalanan · Layanan'},
+ {title:'GERBONG<br><span class="accent">BARANG</span>',eyebrow:'Angkutan barang',subtitle:'Mengangkut peti kemas, batu bara, dan hasil industri antarwilayah.',kai:'Angkutan peti kemas dan curah',caption:'Muatan · Kapasitas · Distribusi'},
+ {title:'KERETA REL<br><span class="accent">LISTRIK</span>',eyebrow:'Komuter perkotaan',subtitle:'Tenaga listrik, rangkaian terhubung, mobilitas kota.',kai:'KRL Commuter Line Jabodetabek',caption:'Listrik · Terhubung · Perkotaan'},
+ {title:'KERETA<br><span class="accent">CEPAT</span>',eyebrow:'Kecepatan tinggi',subtitle:'Perjalanan antarkota dengan waktu tempuh jauh lebih singkat.',kai:'Whoosh Jakarta–Bandung (dioperasikan PT KCIC)',caption:'Kecepatan · Aerodinamika · Presisi'},
+ {title:'LOKOMOTIF<br><span class="accent">UAP</span>',eyebrow:'Warisan perkeretaapian',subtitle:'Era uap yang membentuk sejarah kereta api Indonesia.',kai:'Kereta wisata uap, mis. Jaladara di Solo',caption:'Sejarah · Uap · Mekanik'},
+ {title:'KERETA REL<br><span class="accent">DIESEL</span>',eyebrow:'Rel diesel',subtitle:'Rangkaian bertenaga sendiri untuk jalur regional.',kai:'Layanan kereta rel diesel regional',caption:'Diesel · Mandiri · Regional'},
+ {title:'KENDARAAN<br><span class="accent">KHUSUS</span>',eyebrow:'Prasarana',subtitle:'Armada teknis yang menjaga jalur tetap aman.',kai:'Kereta inspeksi dan perawatan jalur',caption:'Periksa · Rawat · Lindungi'},
+ {title:'KERETA<br><span class="accent">MAKAN</span>',eyebrow:'Layanan di perjalanan',subtitle:'Ruang makan dan minum selama perjalanan jarak jauh.',kai:'Kereta makan (restorasi)',caption:'Hidangan · Layanan · Perjalanan'},
+ {title:'KERETA<br><span class="accent">PENDUKUNG</span>',eyebrow:'Dukungan operasi',subtitle:'Kereta bagasi, pembangkit, dan dinas di balik layar.',kai:'Kereta bagasi dan pembangkit',caption:'Dukung · Perlengkapan · Operasi'}
+];
+collection.forEach((d, i) => Object.assign(d, META[i]));
+
+// ===== Ilustrasi kereta bergaya KAI (SVG): bodi stainless perak, garis oranye dan biru =====
+const DEFS = `<defs>
+<linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7f9fc"/><stop offset=".5" stop-color="#d5dbe6"/><stop offset="1" stop-color="#8d99ae"/></linearGradient>
+<linearGradient id="nv" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3a62c0"/><stop offset=".5" stop-color="#1f3f94"/><stop offset="1" stop-color="#0f2255"/></linearGradient>
+<linearGradient id="og" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffa45c"/><stop offset="1" stop-color="#e8680f"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27456f"/><stop offset=".55" stop-color="#0d1a30"/><stop offset="1" stop-color="#1b3358"/></linearGradient>
+<linearGradient id="rd" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e84a5c"/><stop offset="1" stop-color="#a60f25"/></linearGradient>
+<linearGradient id="bk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5a6070"/><stop offset=".5" stop-color="#2a2e3a"/><stop offset="1" stop-color="#12151c"/></linearGradient>
+<linearGradient id="yl" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd36b"/><stop offset="1" stop-color="#f08c14"/></linearGradient>
+</defs>`;
+const SCENE = `<ellipse cx="450" cy="382" rx="410" ry="13" fill="#000" opacity=".4"/><rect x="10" y="371" width="880" height="6" rx="3" fill="#9aa7bd"/>`
+  + Array.from({length: 22}, (_, i) => `<rect x="${20 + i * 40}" y="378" width="22" height="8" fill="#3a4560"/>`).join("");
+
+const wheel = (cx, cy = 353, r = 19) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#0e1424" stroke="#6b7b95" stroke-width="5"/><circle cx="${cx}" cy="${cy}" r="6" fill="#b9c4d6"/>`;
+const bogie = x => `<rect x="${x - 58}" y="338" width="116" height="14" rx="6" fill="#1b2336"/>` + wheel(x - 32) + wheel(x + 32);
+const bogie3 = x => `<rect x="${x - 80}" y="338" width="160" height="14" rx="6" fill="#1b2336"/>` + wheel(x - 50) + wheel(x) + wheel(x + 50);
+const glass = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="7" fill="url(#gl)" stroke="#0b1426" stroke-width="2"/><path d="M${x + 6} ${y + h - 6}L${x + w * .35} ${y + 6}H${x + w * .5}L${x + w * .15} ${y + h - 6}Z" fill="#fff" opacity=".12"/>`;
+const stripes = (x0, x1, y = 300) => `<rect x="${x0}" y="${y}" width="${x1 - x0}" height="9" fill="url(#og)"/><rect x="${x0}" y="${y + 11}" width="${x1 - x0}" height="13" fill="url(#nv)"/>`;
+const label = (x, y, t, sz = 16, col = "#14213d") => `<text x="${x}" y="${y}" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="${sz}" letter-spacing="2" fill="${col}">${t}</text>`;
+
+// Gerbong penumpang stainless steel (dipakai juga untuk kereta makan dan pembangkit)
+function car(x0, x1, o = {}) {
+  const w = x1 - x0, n = o.n ?? 7, sp = o.span || [x0 + 120, x1 - 120], g = (sp[1] - sp[0]) / (n || 1);
+  let s = `<rect x="${x0}" y="196" width="${w}" height="144" rx="16" fill="url(#st)" stroke="#6f7d94" stroke-width="2"/>`
+    + `<rect x="${x0 + 12}" y="201" width="${w - 24}" height="9" rx="4" fill="#fff" opacity=".75"/>`
+    + `<rect x="${x0 + 70}" y="180" width="${w - 140}" height="17" rx="8" fill="#aab4c6" stroke="#6f7d94" stroke-width="2"/>`
+    + stripes(x0, x1) + `<rect x="${x0}" y="326" width="${w}" height="14" rx="6" fill="#2a3246"/>`;
+  for (let i = 0; i < n; i++) s += glass(sp[0] + i * g + 4, 222, g - 8, 58);
+  for (const dx of [x0 + 22, x1 - 84]) s += `<rect x="${dx}" y="214" width="62" height="108" rx="6" fill="#c3ccda" stroke="#6f7d94" stroke-width="2"/>` + glass(dx + 11, 224, 40, 46);
+  return s + label(sp[0], 294, o.t || "EKSEKUTIF", 15) + label(sp[1] - 40, 294, "KAI", 17, "#e8680f") + bogie(x0 + 110) + bogie(x1 - 110);
+}
+
+// KRL (dengan pantograf) dan kereta rel diesel
+function railcar(o) {
+  let s = `<path d="M76 340V216Q76 200 92 200H700Q770 200 806 250L836 300V340Z" fill="url(#st)" stroke="#6f7d94" stroke-width="2"/>`
+    + `<rect x="92" y="205" width="600" height="8" rx="4" fill="#fff" opacity=".75"/>` + stripes(76, 836)
+    + `<rect x="76" y="326" width="760" height="14" rx="6" fill="#2a3246"/>`;
+  for (const dx of [120, 300, 480]) s += `<rect x="${dx}" y="214" width="64" height="110" rx="6" fill="#c9d1de" stroke="#6f7d94" stroke-width="2"/>` + glass(dx + 9, 224, 46, 50);
+  for (const [x, w] of [[190, 100], [370, 100], [550, 150]]) s += glass(x, 222, w, 58);
+  s += `<path d="M714 214Q762 216 792 258L800 280H714Z" fill="url(#gl)" stroke="#0b1426" stroke-width="2"/>`
+    + `<circle cx="826" cy="304" r="5" fill="#ffe9a8"/><circle cx="826" cy="318" r="4" fill="#ff5a5a"/>`;
+  s += o.pan
+    ? `<rect x="280" y="194" width="84" height="8" fill="#6f7d94"/><g stroke="#2a3246" stroke-width="6" fill="none" stroke-linecap="round"><path d="M290 194L322 156L354 194"/><path d="M304 156H340"/></g><rect x="520" y="186" width="120" height="14" rx="6" fill="#aab4c6" stroke="#6f7d94" stroke-width="2"/>`
+    : `<rect x="230" y="182" width="190" height="20" rx="8" fill="#aab4c6" stroke="#6f7d94" stroke-width="2"/><rect x="560" y="184" width="16" height="18" fill="#3a4560"/><rect x="590" y="184" width="16" height="18" fill="#3a4560"/>`;
+  return s + label(196, 294, "KAI", 17, "#e8680f") + label(552, 294, o.t, 14) + bogie(190) + bogie(650);
+}
+
+const BUILD = {
+  loco: () => `<rect x="300" y="338" width="320" height="26" rx="12" fill="#1b2336"/>`
+    + `<path d="M100 338V210Q100 192 118 192H280V232H770Q806 232 816 268L824 338Z" fill="url(#nv)" stroke="#0b1840" stroke-width="2"/>`
+    + `<path d="M100 276H818L821 300H100Z" fill="#f4f7fc"/><path d="M100 300H822L824 322H100Z" fill="url(#og)"/>`
+    + glass(128, 206, 60, 52) + glass(200, 206, 60, 52) + `<rect x="190" y="180" width="30" height="12" fill="#cfd6e2"/>`
+    + `<path d="M360 234V276M470 234V276M580 234V276" stroke="#0b1840" stroke-opacity=".5" stroke-width="2"/>`
+    + `<g fill="#0b1840" opacity=".55">` + Array.from({length: 6}, (_, i) => `<rect x="${640 + i * 18}" y="246" width="10" height="22" rx="3"/>`).join("") + `</g>`
+    + label(310, 262, "KAI", 30, "#fff") + label(120, 294, "CC 206 13", 16) + `<rect x="800" y="250" width="14" height="16" rx="4" fill="#ffe9a8"/>`
+    + bogie3(240) + bogie3(660),
+
+  coach: () => car(70, 830, {n: 7}),
+  dining: () => car(70, 830, {n: 3, span: [190, 520], t: "RESTORASI"})
+    + `<rect x="540" y="222" width="150" height="58" rx="6" fill="#d9e0ec" stroke="#6f7d94" stroke-width="2"/>`
+    + Array.from({length: 5}, (_, i) => `<path d="M550 ${232 + i * 10}H680" stroke="#8d99ae" stroke-width="3"/>`).join(""),
+  support: () => car(70, 830, {n: 0, t: "PEMBANGKIT"})
+    + Array.from({length: 5}, (_, i) => `<rect x="${190 + i * 100}" y="222" width="84" height="56" rx="5" fill="#bcc6d6" stroke="#6f7d94" stroke-width="2"/>` + [0, 1, 2, 3].map(k => `<path d="M${198 + i * 100} ${234 + k * 13}H${266 + i * 100}" stroke="#8d99ae" stroke-width="3"/>`).join("")).join(""),
+
+  emu: () => railcar({pan: 1, t: "COMMUTER LINE"}),
+  dmu: () => railcar({pan: 0, t: "REL DIESEL"}),
+
+  speed: () => `<path d="M52 338V240Q52 206 90 206H470Q640 206 760 262Q830 296 868 326L862 338Z" fill="url(#st)" stroke="#6f7d94" stroke-width="2"/>`
+    + `<rect x="80" y="211" width="420" height="8" rx="4" fill="#fff" opacity=".8"/>`
+    + `<path d="M52 288H800Q836 306 862 326L860 338H52Z" fill="url(#rd)"/><path d="M52 286H800Q834 303 858 322" fill="none" stroke="#fff" stroke-width="3"/>`
+    + Array.from({length: 8}, (_, i) => glass(100 + i * 56, 228, 44, 34)).join("")
+    + `<path d="M560 212Q690 214 772 262Q790 272 800 284H556Z" fill="url(#gl)" stroke="#0b1426" stroke-width="2"/>`
+    + label(120, 324, "WHOOSH", 26, "#fff") + `<circle cx="846" cy="318" r="4" fill="#ffe9a8"/>`
+    + bogie(150) + bogie(350) + bogie(550) + bogie(740),
+
+  steam: () => {
+    const dr = cx => `<circle cx="${cx}" cy="332" r="40" fill="#b3261e" stroke="#14171f" stroke-width="7"/><circle cx="${cx}" cy="332" r="10" fill="#e0c36a"/>`
+      + [[34, 0], [0, 34], [24, 24], [24, -24]].map(([dx, dy]) => `<path d="M${cx - dx} ${332 - dy}L${cx + dx} ${332 + dy}" stroke="#14171f" stroke-width="6"/>`).join("");
+    return `<rect x="50" y="236" width="200" height="96" rx="8" fill="url(#bk)" stroke="#0b0d12" stroke-width="2"/><path d="M56 238Q100 200 160 214Q220 202 246 238Z" fill="#23262f"/><rect x="50" y="312" width="200" height="6" fill="#c59a3a"/>`
+      + label(86, 292, "JALADARA", 24, "#e0c36a") + `<rect x="250" y="300" width="16" height="8" fill="#2a3246"/>`
+      + `<rect x="262" y="318" width="520" height="14" fill="#1b2336"/>`
+      + `<rect x="262" y="190" width="138" height="142" rx="8" fill="#8b1e1e"/><rect x="252" y="180" width="158" height="14" rx="6" fill="#3b0e0e"/>` + glass(290, 214, 70, 56)
+      + `<rect x="400" y="228" width="392" height="92" rx="44" fill="url(#bk)" stroke="#0b0d12" stroke-width="2"/><rect x="430" y="236" width="320" height="8" rx="4" fill="#fff" opacity=".18"/>`
+      + [480, 570, 660].map(x => `<rect x="${x}" y="228" width="10" height="92" fill="#c59a3a"/>`).join("")
+      + `<rect x="730" y="172" width="28" height="62" fill="url(#bk)"/><rect x="720" y="160" width="48" height="16" rx="7" fill="#c59a3a"/>`
+      + `<path d="M500 230Q500 196 530 196Q560 196 560 230Z" fill="#c59a3a"/><path d="M610 230Q610 206 632 206Q654 206 654 230Z" fill="#c59a3a"/>`
+      + `<rect x="776" y="238" width="22" height="26" rx="4" fill="#ffe9a8"/><path d="M786 330L836 366H770Z" fill="#3a3f4d"/>`
+      + `<rect x="716" y="320" width="60" height="30" rx="10" fill="#4a505e"/><path d="M650 346H724" stroke="#aab4c6" stroke-width="7"/><path d="M470 346H650" stroke="#d3d9e4" stroke-width="9" stroke-linecap="round"/>`
+      + dr(470) + dr(560) + dr(650) + bogie(160) + wheel(745)
+      + `<g fill="#fff"><circle cx="744" cy="130" r="22" opacity=".4"/><circle cx="780" cy="96" r="30" opacity=".28"/><circle cx="824" cy="58" r="38" opacity=".18"/></g>`;
+  },
+
+  freight: () => {
+    const box = (x, c, t) => {
+      let b = `<rect x="${x}" y="196" width="340" height="124" rx="4" fill="${c}" stroke="#0b1426" stroke-opacity=".5" stroke-width="2"/>`;
+      for (let i = 1; i < 24; i++) b += `<path d="M${x + i * 14} 202V314" stroke="#000" stroke-opacity=".16" stroke-width="3"/>`;
+      b += `<rect x="${x}" y="196" width="340" height="12" fill="#fff" opacity=".15"/>`;
+      for (const cx of [x, x + 330]) for (const cy of [196, 310]) b += `<rect x="${cx}" y="${cy}" width="10" height="10" fill="#2a3246"/>`;
+      return b + label(x + 24, 270, t, 34, "#fff");
+    };
+    return `<rect x="70" y="320" width="760" height="18" rx="4" fill="#2a3246"/><rect x="70" y="332" width="760" height="6" fill="url(#og)"/>`
+      + box(100, "#1f3f94", "KAI LOGISTIK") + box(460, "#e8680f", "PETI KEMAS")
+      + `<rect x="50" y="326" width="22" height="8" fill="#4a5470"/><rect x="828" y="326" width="22" height="8" fill="#4a5470"/>` + bogie(190) + bogie(710);
+  },
+
+  special: () => `<path d="M180 338V252Q180 230 204 230H660Q702 230 724 262L742 300V338Z" fill="url(#yl)" stroke="#8a4b05" stroke-width="2"/>`
+    + `<rect x="180" y="292" width="562" height="8" fill="#fff"/><rect x="180" y="300" width="562" height="24" fill="url(#nv)"/>`
+    + `<rect x="210" y="214" width="420" height="18" rx="6" fill="#8a4b05" opacity=".5"/>`
+    + [240, 320, 400].map(x => `<rect x="${x}" y="204" width="54" height="14" rx="5" fill="#fff6c8" stroke="#8a4b05"/>`).join("")
+    + `<circle cx="500" cy="216" r="11" fill="#ff3b30"/>`
+    + glass(210, 246, 90, 42) + glass(318, 246, 90, 42) + glass(426, 246, 90, 42)
+    + `<path d="M640 240Q690 242 718 270L728 288H640Z" fill="url(#gl)" stroke="#0b1426" stroke-width="2"/>`
+    + label(214, 318, "KA INSPEKSI", 17, "#fff")
+    + `<rect x="140" y="346" width="640" height="10" rx="4" fill="#2a3246"/>` + [150, 410, 470, 530, 710].map(x => `<rect x="${x}" y="340" width="34" height="14" rx="4" fill="#ff8a3d"/>`).join("")
+    + bogie(300) + bogie(620)
+};
+
+// ===== Tampilan dan navigasi =====
+const $q = s => document.querySelector(s);
+let index = 0, busy = false, sx = 0, sy = 0, drag = false;
+const pad = n => String(n).padStart(2, "0");
+const dt = (l, t) => `<article class="dt"><h3>${l}</h3><p>${t}</p></article>`;
+
+function render() {
+  const d = collection[index];
+  $q("#eyebrow").textContent = d.eyebrow; $q("#cur").textContent = d.id; $q("#title").innerHTML = d.title;
+  $q("#sub").textContent = d.subtitle; $q("#ov").textContent = d.overview;
+  $q("#det").innerHTML = dt("Fungsi utama", d.function) + dt("Ciri-ciri", d.character) + dt("Teknologi", d.technology) + dt("Contoh", d.examples);
+  $q("#fact").innerHTML = "<strong>Tahukah kamu? </strong>" + d.fact;
+  $q("#kai").textContent = d.kai; $q("#cap").textContent = d.caption; $q("#fig").textContent = "Gambar " + d.id;
+  $q("#svg").innerHTML = SCENE + BUILD[d.kind]();
+  $q("#svg").setAttribute("aria-label", "Ilustrasi " + d.kai);
+  $q("#bar").style.width = (index + 1) / collection.length * 100 + "%";
+  [...$q("#dots").children].forEach((b, i) => { b.classList.toggle("on", i === index); b.setAttribute("aria-current", i === index); });
+}
+function go(n) {
+  if (busy || n === index) return;
+  busy = true;
+  const s = $q(".showcase");
+  s.classList.remove("in"); s.classList.add("out");
+  setTimeout(() => {
+    index = (n + collection.length) % collection.length;
+    document.body.insertAdjacentHTML("afterbegin", '<svg width="0" height="0" style="position:absolute" aria-hidden="true">' + DEFS + '</svg>');
+window.KAI_ART = kind => '<svg viewBox="60 160 820 224" style="width:100%;display:block" aria-hidden="true">' + BUILD[kind]() + '</svg>';
+render();
+    s.classList.remove("out"); void s.offsetWidth; s.classList.add("in");
+    setTimeout(() => busy = false, 700);
+  }, 300);
+}
+collection.forEach((d, i) => {
+  const b = document.createElement("button");
+  b.className = "dot"; b.type = "button"; b.setAttribute("aria-label", "Buka " + d.kai);
+  b.onclick = () => go(i); $q("#dots").appendChild(b);
+});
+$q("#tot").textContent = pad(collection.length);
+$q("#prev").onclick = () => go(index - 1);
+$q("#next").onclick = () => go(index + 1);
+let tampak = false;
+new IntersectionObserver(es => { tampak = es[0].isIntersecting; }, {threshold: .25}).observe($q("#koleksi"));
+document.addEventListener("keydown", e => {
+  if (!tampak || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+  if (e.key === "ArrowRight") { e.preventDefault(); go(index + 1); }
+  if (e.key === "ArrowLeft") { e.preventDefault(); go(index - 1); }
+});
+const st = $q("#stage");
+st.addEventListener("pointerdown", e => { if (e.pointerType === "mouse" && e.button !== 0) return; sx = e.clientX; sy = e.clientY; drag = true; });
+st.addEventListener("pointerup", e => {
+  if (!drag) return; drag = false;
+  const dx = e.clientX - sx, dy = e.clientY - sy;
+  if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.2) go(index + (dx < 0 ? 1 : -1));
+});
+st.addEventListener("pointercancel", () => drag = false);
+st.addEventListener("pointerleave", () => drag = false);
+
+document.body.insertAdjacentHTML("afterbegin", '<svg width="0" height="0" style="position:absolute" aria-hidden="true">' + DEFS + '</svg>');
+window.KAI_ART = kind => '<svg viewBox="60 160 820 224" style="width:100%;display:block" aria-hidden="true">' + BUILD[kind]() + '</svg>';
+render();
+})();
+
+// Hero: pakai video jika ada, kalau tidak tampilkan kereta kartun berjalan
+$("runTrain").innerHTML = window.KAI_ART("loco");
+const hero = $("beranda"), vid = $("vid");
+const adaVideo = () => hero.classList.remove("no-video");
+vid.addEventListener("loadeddata", adaVideo);
+if(vid.readyState >= 2) adaVideo();
+if(matchMedia("(prefers-reduced-motion:reduce)").matches) vid.pause();
+
+tampil();
+
+// ===== Controller Video Opening ("Tekan apa saja") =====
+(function initVideoOpening() {
+  const screen = document.getElementById("intro-screen");
+  const introVid = document.getElementById("intro-video");
+  const prompt = document.getElementById("intro-prompt");
+  const skipBtn = document.getElementById("intro-skip");
+  if (!screen || !introVid || !prompt) return;
+
+  let videoFinished = false;
+  let entered = false;
+
+  function showPrompt() {
+    if (videoFinished) return;
+    videoFinished = true;
+    prompt.classList.add("show");
+  }
+
+  function enterMainSite() {
+    if (entered) return;
+    entered = true;
+    screen.classList.add("hidden");
+    document.body.classList.remove("intro-active");
+    window.scrollTo({ top: 0, behavior: "instant" });
+    setTimeout(() => {
+      screen.remove();
+    }, 950);
+  }
+
+  // Saat video selesai diputar, tampilkan teks "Tekan apa saja" di bawahnya
+  introVid.addEventListener("ended", showPrompt);
+
+  // Fallback jika browser memblokir autoplay atau file video gagal dimuat
+  introVid.addEventListener("error", showPrompt);
+  const playPromise = introVid.play();
+  if (playPromise !== undefined) {
+    playPromise.catch(() => {
+      // Jika autoplay dicegah browser, tampilkan prompt agar user tetap bisa masuk
+      showPrompt();
+    });
+  }
+
+  // Jaga-jaga jika durasi 7.6 detik terlampaui namun event 'ended' tertunda
+  setTimeout(showPrompt, 8200);
+
+  // Tombol lewati di pojok kanan atas
+  if (skipBtn) {
+    skipBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      enterMainSite();
+    });
+  }
+
+  // Ketika video sudah selesai (teks "Tekan apa saja" muncul), tombol keyboard atau klik apa saja akan masuk ke web
+  window.addEventListener("keydown", (e) => {
+    if (!entered && videoFinished) {
+      e.preventDefault();
+      enterMainSite();
+    }
+  });
+
+  screen.addEventListener("click", () => {
+    if (!entered && videoFinished) {
+      enterMainSite();
+    }
+  });
+
+  prompt.addEventListener("click", (e) => {
+    e.stopPropagation();
+    enterMainSite();
+  });
+})();
+
+// ===== iOS / iPhone Fluid Interactive Motion Controller =====
+(function initAppleMotion() {
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const menu = document.querySelector("nav.menu");
+  const pill = menu ? menu.querySelector(".nav-pill") : null;
+  const navLinks = menu ? [...menu.querySelectorAll("a")] : [];
+  let activeLink = navLinks[0] || null;
+
+  function movePill(target) {
+    if (!pill || !target || !menu) return;
+    const menuRect = menu.getBoundingClientRect();
+    const linkRect = target.getBoundingClientRect();
+    pill.style.width = `${linkRect.width}px`;
+    pill.style.transform = `translateX(${linkRect.left - menuRect.left}px)`;
+    pill.style.opacity = "1";
+    navLinks.forEach(a => a.classList.toggle("active", a === target));
+  }
+
+  if (menu && pill && navLinks.length) {
+    requestAnimationFrame(() => movePill(activeLink));
+    window.addEventListener("resize", () => movePill(activeLink), { passive: true });
+    navLinks.forEach(link => {
+      link.addEventListener("mouseenter", () => movePill(link));
+      link.addEventListener("focus", () => movePill(link));
+      link.addEventListener("click", () => { activeLink = link; movePill(link); });
+    });
+    menu.addEventListener("mouseleave", () => movePill(activeLink));
+  }
+
+  const header = document.querySelector("header.nav");
+  const topBar = document.getElementById("ios-scroll-progress");
+  const heroIn = document.querySelector(".hero-in");
+  const heroEl = document.getElementById("beranda");
+  const lineEl = document.querySelector(".line");
+  const railBeam = document.getElementById("railBeam");
+  const sections = ["jenis", "sejarah", "katalog"].map(id => document.getElementById(id)).filter(Boolean);
+
+  let ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const y = window.scrollY;
+      const docH = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docH > 0 ? Math.min(Math.max(y / docH, 0), 1) : 0;
+
+      if (topBar) topBar.style.transform = `scaleX(${progress})`;
+      if (header) header.classList.toggle("scrolled", y > 24);
+
+      if (!reduceMotion && heroIn && heroEl && y < heroEl.offsetHeight && !document.body.classList.contains("intro-active")) {
+        const ratio = y / heroEl.offsetHeight;
+        heroIn.style.transform = `translateY(${y * 0.24}px) scale(${1 - ratio * 0.04})`;
+        heroIn.style.opacity = `${Math.max(1 - ratio * 1.35, 0)}`;
+      }
+
+      if (lineEl && railBeam) {
+        const rect = lineEl.getBoundingClientRect();
+        const triggerPoint = window.innerHeight * 0.58;
+        const traversed = triggerPoint - rect.top;
+        const railRatio = Math.min(Math.max(traversed / rect.height, 0), 1);
+        railBeam.style.transform = `translateX(-50%) scaleY(${railRatio})`;
+      }
+
+      const scrollMid = y + window.innerHeight * 0.35;
+      let currentSec = null;
+      for (const sec of sections) {
+        if (scrollMid >= sec.offsetTop) currentSec = sec.id;
+      }
+      if (currentSec) {
+        const matched = navLinks.find(a => a.getAttribute("href") === `#${currentSec}`);
+        if (matched && matched !== activeLink) {
+          activeLink = matched;
+          if (!menu.matches(":hover")) movePill(activeLink);
+        }
+      }
+
+      ticking = false;
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  document.querySelectorAll("section h2, section .lead").forEach(el => el.classList.add("reveal-up"));
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.14, rootMargin: "0px 0px -40px 0px" });
+
+  document.querySelectorAll(".line li, .reveal-up").forEach(el => revealObserver.observe(el));
+
+  const stage = document.getElementById("stage");
+  const renderBox = stage ? stage.querySelector(".render") : null;
+  if (stage && renderBox && !reduceMotion) {
+    stage.addEventListener("pointermove", e => {
+      if (e.pointerType !== "mouse") return;
+      const r = stage.getBoundingClientRect();
+      const nx = (e.clientX - r.left) / r.width - 0.5;
+      const ny = (e.clientY - r.top) / r.height - 0.5;
+      stage.style.transform = `perspective(1100px) rotateY(${nx * 6}deg) rotateX(${-ny * 5}deg)`;
+      renderBox.style.transform = `translate3d(${nx * 16}px, ${ny * 10 - 4}px, 24px) scale(1.02)`;
+    });
+    stage.addEventListener("pointerleave", () => {
+      stage.style.transform = "";
+      renderBox.style.transform = "";
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
